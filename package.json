@@ -1,0 +1,1 @@
+{"description":"Writes Grandpa's funniest one-liner text message to /output/entry.txt","license":"MIT","name":"grandpa-funniest-one-liner","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
